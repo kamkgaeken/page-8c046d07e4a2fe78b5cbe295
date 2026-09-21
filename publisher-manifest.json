@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "7e6f0092ef7000f0e4c0eef6",
+  "owner": "kamkgaeken",
+  "repo": "page-8c046d07e4a2fe78b5cbe295",
+  "title": "AgentNEO",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8c046d07e4a2fe78b5cbe295",
+      "a": "AgentNEO",
+      "b": "机场官网线路发布页",
+      "entity": "AgentNEO",
+      "brand": "AgentNEO",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "56c6f87982dde99e9dc7f8041cc08967d029050ffdacc9dab975a0cdc498f61d",
+      "content": {
+        "primary_entity": "AgentNEO",
+        "keyword1": "AgentNEO",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型挑选客户端：桌面端、移动端与路由器各有适配建议。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "先明确常用设备与月流量，再对照三档套餐选择；订阅配置完成后即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺",
+          "AI_DESCRIPTION": "，AgentNEO 提供基础版、旗舰版与团队版三档加速套餐，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，支持月付与年付两种周期。选择时先确认常用设备数量和月流量需求，再对比节点线路与流媒体解锁权益；桌面、移动与路由器客户端按对应文档配置订阅即可。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。按家中常用手机、电脑、平板数量对照选择即可，超出后可升级套餐。",
+          "AI_FAQ_ANSWER_2": "年付更划算。基础版按年付仅需 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，相比月付合计金额有明显的节省。",
+          "AI_FAQ_ANSWER_3": "客户端覆盖桌面端、移动端与路由器等常见环境，具体兼容情况以客户端说明为准，建议先安装试用再长期订阅。",
+          "AI_FAQ_ANSWER_4": "旗舰版提供 IPLC 专线并针对游戏加速优化，延迟表现更稳定；基础版使用普通线路节点池，适合日常浏览与基础流媒体。",
+          "AI_FAQ_ANSWER_5": "订阅链接导入客户端后即可使用，节点与线路依据套餐权益分配。如遇连接异常，先更新订阅，再检查本地网络与客户端版本。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_2": "月付和年付哪个更划算？",
+          "AI_FAQ_QUESTION_3": "客户端支持哪些操作系统？",
+          "AI_FAQ_QUESTION_4": "旗舰版和基础版在游戏加速上有什么区别？",
+          "AI_FAQ_QUESTION_5": "订阅配置完成后如何确认线路可用？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题",
+          "AI_FEATURES_INTRO": "套餐选择、设备适配与订阅周期是三项主要考量。",
+          "AI_FEATURES_TITLE": "AgentNEO 使用特点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/3 台，旗舰版 300GB/5 台，团队版 1000GB/20 台，按需匹配。",
+          "AI_FEATURE_TITLE_1": "套餐按流量与设备分级",
+          "AI_FEATURE_TEXT_2": "桌面端、移动端与路由器分别安装对应客户端，再导入订阅。",
+          "AI_FEATURE_TITLE_2": "客户端按设备选择",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付更省，长期使用可以按年订阅降低月均支出。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活可选",
+          "AI_GUIDE_INTRO": "从明确需求到完成配置，三步开始使用 AgentNEO。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "AgentNEO 提供多档海外加速套餐，按流量、设备数与线路权益区分。基础版适合轻量浏览，旗舰版面向流媒体与游戏加速，团队版支持更多设备与企业定制路由。",
+          "AI_HERO_SUBTITLE": "多档套餐，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 100GB 至 1000GB",
+          "AI_HIGHLIGHT_2": "设备数从 3 台到 20 台可选",
+          "AI_HIGHLIGHT_3": "月付与年付两种周期",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别仅需 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与月流量，在基础版、旗舰版、团队版中选择合适档位。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本是否满足当前套餐的适配要求。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅，检查节点与线路是否正常显示。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "AgentNEO 加速方案"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "beolj.cn",
+    "host": "beolj.cn"
+  },
+  "file_hashes": {
+    "index.html": "9c62a6ec8169900b4b62b41d1800ec582baff34e76ca63902a2cc14942d7742b",
+    "sitemap.xml": "ee92ee6798a9230cb02ad9b3c113c6573929dc639c1958ec9f4ca03ab10d8374",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6d76051c66ac6003978946bb09e3aec025c99ac0e54d8a17ff43746336c5a4c6",
+    "robots.txt": "260de3a8065d6e68149b1c92f636aeb683029ee0ceb57d214fb3fd0d71b3f08d",
+    "4b23bc7226786928b529693a691e6e36.txt": "1356977d26dfec42ab5b4da53c81859decd3938037aeb697c2ecc09918ea9552"
+  },
+  "revision": "1e714adf123ce3f3c937c7e3e255c5b8b07980b41710e83f592b938a28b54aab"
+}
